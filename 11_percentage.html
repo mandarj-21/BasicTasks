@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <label for="">Marks of subject 1</label>
+    <input id="sub1" type="number">
+
+    <br><br>
+
+    <label for="">Marks of subject 2</label>
+    <input id="sub2" type="number">
+    <br><br>
+
+    <label for="">Marks of subject 3</label>
+    <input id="sub3" type="number">
+    <br><br>
+
+    <button onclick="calculate()">Calculate</button>
+    <br><br>
+    <hr>
+
+    <h1>Output :-</h1>
+    <h1 id="output"></h1>
+    <h1 id="out"></h1>
+
+    <br><br>
+    <script>
+        function calculate(){
+            let sub1 = Number(document.getElementById("sub1").value)
+            let sub2 = Number(document.getElementById("sub2").value)
+            let sub3 = Number(document.getElementById("sub3").value)
+
+            let total = sub1 + sub2 + sub3
+            let percentage = (total/300) * 100
+
+            document.getElementById("output").innerHTML = "Total Marks " + ' = ' + total
+            document.getElementById("out").innerHTML = "Percentage " + ' = ' + percentage
+
+        }
+    </script>
+</body>
+</html>

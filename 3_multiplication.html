@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 style="text-align: center;" >Multiplication</h1>
+    
+    <label for="">num1</label>
+    <input id="num1" type="number">
+    <br><br>
+    <label for="">num2</label>
+    <input id="num2" type="number">
+    <br><br>
+
+    <button onclick="getValue()">Get Value</button>
+    <hr>
+
+    <h1>Output :-</h1>
+    <h1 id="output">****</h1>
+
+    <script>
+        function getValue(){
+
+            let num1 = Number(document.getElementById("num1").value)
+            let num2 = Number(document.getElementById("num2").value)
+
+            let Multiplication = num1 * num2;
+            console.log(Multiplication)
+
+            document.getElementById("output").innerHTML = 'Multipiction of' + num1 + 'x' + num2 + '=' + Multiplication;
+        }
+
+    </script>
+</body>
+</html>

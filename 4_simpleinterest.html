@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center;">Simple Intrest</h1>
+
+    <label for="">Principal amount</label>
+    <input id="Principal" type="number">
+    <br><br>
+    <label for="">Intrest rate</label>
+    <input id="Intrest" type="number">
+    <br><br>
+    <label for="">Years</label>
+    <input id="Years" type="number">
+    <br><br>
+
+    <button onclick="getValue()"> Get Value </button>
+    <hr>
+
+    <h1>Output :-</h1>
+    <h1 id="output">****</h1>
+    
+    <script>
+        function getValue(){
+            let Principal = Number(document.getElementById("Principal").value)
+            let Intrest = Number(document.getElementById("Intrest").value)
+            let Years = Number(document.getElementById("Years").value)
+
+       let si = (Principal*Intrest*Years)/100
+       console.log(si)
+
+       document.getElementById("output").innerHTML = 'Simple Intrest' + ' is ' + si;
+        }
+       
+           </script>
+    
+</body>
+</html>

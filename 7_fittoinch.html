@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="">Feet</label>
+    <input id="feet" type="number">
+    <br><br>
+
+    <button onclick="convert()">Convert</button>
+    <br>
+<hr>
+    <h1>Output :-</h1>
+    <h1 id="output"></h1>
+    
+    <script>
+        function convert(){
+            let feet = Number(document.getElementById("feet").value)
+
+            let inches = feet * 12
+            console.log(inches)
+
+            document.getElementById("output").innerHTML = "inches" + ' = ' + inches
+        }
+    </script>
+</body>
+</html>
